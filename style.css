@@ -1,0 +1,640 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+
+    background:#6b0f1a;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 50px;
+
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#d9d9d9;
+}
+
+/* HOME */
+
+.home{
+    height:100vh;
+
+    background-image:
+    linear-gradient(
+        rgba(107,15,26,0.7),
+        rgba(107,15,26,0.7)
+    ),
+    url("bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* TEXT HOME */
+
+.home h1{
+    color:white;
+    font-size:80px;
+    letter-spacing:4px;
+
+    text-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* SECTION */
+
+section{
+    padding:50px 10%;
+}
+
+/* Tugas */
+
+/* HALAMAN TUGAS */
+
+.tugas{
+    background:#313131;
+    min-height:100vh;
+
+    padding-top:140px;
+    padding-left:10%;
+    padding-right:10%;
+    padding-bottom:50px;
+}
+
+/* JUDUL */
+
+.tugas h2{
+    text-align:center;
+    margin-bottom:50px;
+
+    color:#f8f6f6;
+    font-size:40px;
+}
+
+/* CONTAINER HORIZONTAL */
+
+.container-tugas{
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:center;
+
+    align-items:stretch;
+
+    gap:30px;
+
+    flex-wrap:nowrap;
+}
+
+/* CARD */
+
+.card{
+    width:320px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    color:rgb(253, 252, 252);
+
+    transition:0.4s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* WARNA */
+
+.card:nth-child(1){
+    background:linear-gradient(135deg,#6b0f1a,#a61b29);
+}
+
+.card:nth-child(2){
+    background:linear-gradient(135deg,#444,#777);
+}
+
+.card:nth-child(3){
+    background:linear-gradient(135deg,#8b1e2d,#c44569);
+}
+
+/* HOVER */
+
+.card:hover{
+    transform:
+    translateY(-15px)
+    scale(1.03);
+}
+
+/* TEXT */
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+/* BUTTON */
+
+.card a{
+    display:inline-block;
+
+    margin-top:15px;
+
+    background:white;
+    color:#6b0f1a;
+
+    padding:10px 15px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+/* HOVER BUTTON */
+
+.card a:hover{
+    background:#dd3e3e;
+}
+
+/* HALAMAN KONTAK */
+
+.kontak-page{
+    min-height:100vh;
+
+    background:linear-gradient(to right, #4b4b4b, #6b0f1a);
+
+    padding-top:140px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* CARD */
+
+.kontak-card{
+    width:900px;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:50px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,0.25);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:45px;
+}
+
+/* FOTO */
+
+.kontak-foto img{
+    width:240px;
+
+    height:240px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:7px solid #6b0f1a;
+}
+
+/* TEXT */
+
+.kontak-text h1{
+    font-size:44px;
+
+    color:#6b0f1a;
+
+    margin-bottom:10px;
+}
+
+.kontak-text p{
+    color:#666;
+
+    margin-bottom:35px;
+
+    font-size:18px;
+
+    line-height:1.7;
+}
+
+/* SOSMED */
+
+.sosmed{
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+/* BUTTON */
+
+.sosmed a{
+    background:#6b0f1a;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 25px;
+
+    border-radius:14px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+    border:2px solid transparent;
+}
+
+/* HOVER */
+
+.sosmed a:hover{
+    background:white;
+
+    color:#6b0f1a;
+
+    border:2px solid #6b0f1a;
+
+    transform:translateX(6px);
+}
+
+/* HALAMAN NIM */
+
+/* ========================= */
+/* HALAMAN NIM */
+/* ========================= */
+
+.nim-page{
+    min-height:100vh;
+
+    background:#f5f5f5;
+
+    padding-top:140px;
+    padding-left:8%;
+    padding-right:8%;
+    padding-bottom:60px;
+}
+
+/* JUDUL */
+
+.nim-page h2{
+    text-align:center;
+
+    font-size:55px;
+
+    color:#6b0f1a;
+
+    margin-bottom:40px;
+}
+
+/* TABLE BOX */
+
+.table-container{
+    background:white;
+
+    border-radius:25px;
+
+    overflow-y:scroll;
+
+    max-height:650px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+/* HEADER */
+
+th{
+    background:#6b0f1a;
+
+    color:white;
+
+    padding:20px;
+
+    font-size:22px;
+
+    position:sticky;
+
+    top:0;
+}
+
+/* DATA */
+
+td{
+    padding:18px;
+
+    font-size:18px;
+
+    border-bottom:1px solid #ddd;
+}
+
+/* SELANG SELING */
+
+tr:nth-child(even){
+    background:#efefef;
+}
+
+/* HOVER */
+
+tr:hover{
+    background:#ead7d7;
+}
+
+/* TOTAL BOX */
+
+.total-box{
+    width:320px;
+
+    margin:30px auto;
+
+    background:#6b0f1a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    font-size:22px;
+}
+
+/* BUTTON MENU */
+
+.menu-link{
+    width:250px;
+
+    padding:18px 30px;
+
+    border-radius:12px;
+
+    background:#7a0013;
+
+    color:white;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    display:inline-block;
+
+    transition:0.3s;
+}
+
+/* HOVER */
+
+.menu-link:hover{
+    background:#a0001a;
+
+    transform:translateY(-5px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    /* NAVBAR */
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    nav ul li {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    /* HOME */
+    .home h1 {
+        font-size: 40px;
+        letter-spacing: 2px;
+    }
+
+    /* TUGAS */
+    .tugas {
+        padding-top: 200px;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .tugas h2 {
+        font-size: 28px;
+    }
+
+    .container-tugas {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    /* KONTAK */
+    .kontak-page {
+        padding-top: 180px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .kontak-card {
+        width: 100%;
+        padding: 30px;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .kontak-foto img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .kontak-text h1 {
+        font-size: 28px;
+    }
+
+    .kontak-text p {
+        font-size: 14px;
+    }
+
+    /* NIM */
+    .nim-page {
+        padding-top: 180px;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .nim-page h2 {
+        font-size: 28px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* BUTTONS */
+    .menu-link {
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 16px;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    /* NAVBAR */
+    nav {
+        padding: 10px 15px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    /* HOME */
+    .home h1 {
+        font-size: 28px;
+    }
+
+    /* TUGAS */
+    .tugas {
+        padding-top: 180px;
+    }
+
+    .tugas h2 {
+        font-size: 22px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+
+    /* KONTAK */
+    .kontak-card {
+        padding: 20px;
+    }
+
+    .kontak-text h1 {
+        font-size: 22px;
+    }
+
+    .kontak-text p {
+        font-size: 13px;
+    }
+
+    .sosmed a {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    /* NIM */
+    .table-container {
+        max-height: 400px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 12px;
+    }
+}

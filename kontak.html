@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kontak</title>
+
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* HALAMAN */
+
+.kontak-page{
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        to right,
+        #4b4b4b,
+        #6b0f1a
+    );
+
+    padding-top:140px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* CARD */
+
+.kontak-card{
+    width:900px;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:50px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:45px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,0.25);
+}
+
+/* FOTO */
+
+.kontak-foto img{
+    width:240px;
+
+    height:240px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:7px solid #6b0f1a;
+}
+
+/* TEXT */
+
+.kontak-text{
+    flex:1;
+}
+
+.kontak-text h1{
+    font-size:42px;
+
+    color:#6b0f1a;
+
+    margin-bottom:10px;
+}
+
+.kontak-text p{
+    font-size:18px;
+
+    color:#666;
+
+    line-height:1.7;
+
+    margin-bottom:35px;
+}
+
+/* SOSMED */
+
+.sosmed{
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+/* BUTTON SOSMED */
+
+.sosmed a{
+    background:#6b0f1a;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 25px;
+
+    border-radius:14px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+    display:block;
+
+    cursor:pointer;
+}
+
+/* HOVER */
+
+.sosmed a:hover{
+    background:#a0001a;
+
+    transform:translateX(6px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .kontak-page {
+        padding-top: 180px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .kontak-card {
+        width: 100%;
+        padding: 25px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .kontak-foto img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .kontak-text h1 {
+        font-size: 24px;
+    }
+
+    .kontak-text p {
+        font-size: 14px;
+    }
+
+    .sosmed a {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 10px 15px;
+    }
+
+    nav ul li a {
+        font-size: 11px;
+    }
+
+    .kontak-page {
+        padding-top: 150px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .kontak-card {
+        padding: 15px;
+    }
+
+    .kontak-foto img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .kontak-text h1 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .kontak-text p {
+        font-size: 12px;
+        margin-bottom: 20px;
+    }
+
+    .sosmed a {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        Ngambis bareng BD
+    </div>
+
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="Assignments.html">ASSIGNMENTS</a></li>
+        <li><a href="tentang.html">ABOUT</a></li>
+        <li><a href="kontak.html">CONTACT</a></li>
+    </ul>
+
+</nav>
+
+<!-- KONTAK -->
+
+<section class="kontak-page">
+
+    <div class="kontak-card">
+
+        <!-- FOTO -->
+
+        <div class="kontak-foto">
+
+            <img src="ocol.jpg" alt="Ocol">
+
+        </div>
+
+        <!-- TEXT -->
+
+        <div class="kontak-text">
+
+            <h1>
+                Talitha Audrey Salsabila (Ocol)
+            </h1>
+
+            <p>
+                Penanggung jawab mata kuliah Program Studi Bisnis Digital.
+            </p>
+
+            <!-- SOSMED -->
+
+            <div class="sosmed">
+
+                <a href="https://wa.me/6281911290311" target="_blank">
+                    WhatsApp — 081911290311
+                </a>
+
+                <a href="https://t.me/ocolnjoy" target="_blank">
+                    Telegram — @ocolnjoy
+                </a>
+
+                <a href="https://www.tiktok.com/@awwubee" target="_blank">
+                    TikTok — @awwubee
+                </a>
+
+                <a href="https://www.instagram.com/audreyyie_/" target="_blank">
+                    Instagram — @audreyyie_
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NIM Mahasiswa/i</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+/* HALAMAN NIM */
+
+.nim-page{
+    min-height:100vh;
+    background:#f5f5f5;
+
+    padding-top:140px;
+    padding-left:8%;
+    padding-right:8%;
+    padding-bottom:60px;
+}
+
+/* JUDUL */
+
+.nim-page h2{
+    text-align:center;
+    font-size:55px;
+    color:#6b0f1a;
+
+    margin-bottom:40px;
+}
+
+/* BOX TABEL */
+
+.table-container{
+    background:white;
+
+    border-radius:25px;
+
+    overflow-y:scroll;
+
+    max-height:650px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+/* HEADER */
+
+th{
+    background:#6b0f1a;
+
+    color:white;
+
+    padding:20px;
+
+    font-size:22px;
+
+    position:sticky;
+
+    top:0;
+}
+
+/* ISI */
+
+td{
+    padding:18px;
+
+    font-size:18px;
+
+    border-bottom:1px solid #ddd;
+}
+
+/* WARNA SELANG SELING */
+
+tr:nth-child(even){
+    background:#efefef;
+}
+
+/* HOVER */
+
+tr:hover{
+    background:#ead7d7;
+}
+
+/* TOTAL */
+
+.total-box{
+    width:320px;
+
+    margin:30px auto;
+
+    background:#6b0f1a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    font-size:22px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .nim-page {
+        padding-top: 180px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .table-container {
+        max-height: 500px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    td {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .menu-link {
+        width: 100%;
+        padding: 15px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 10px 15px;
+    }
+
+    nav ul li a {
+        font-size: 11px;
+    }
+
+    .nim-page {
+        padding-top: 150px;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .nim-page h2 {
+        font-size: 22px;
+    }
+
+    .table-container {
+        max-height: 350px;
+        border-radius: 15px;
+    }
+
+    th {
+        padding: 6px;
+        font-size: 11px;
+    }
+
+    td {
+        padding: 6px;
+        font-size: 10px;
+    }
+
+    .menu-link {
+        width: 100%;
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        Ngambis bareng BD
+    </div>
+
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="Assignments.html">ASSIGNMENTS</a></li>
+        <li><a href="tentang.html">ABOUT</a></li>
+        <li><a href="kontak.html">CONTACT</a></li>
+    </ul>
+
+</nav>
+
+<!-- HALAMAN NIM -->
+
+<section class="nim-page">
+
+    <h2>Daftar NIM Mahasiswa/i BD</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>NO</th>
+                <th>NAMA LENGKAP</th>
+                <th>NIM</th>
+            </tr>
+
+            <tr><td>1</td><td>MUHAMAD TEGUH PIRMANSAH</td><td>2021212025057</td></tr>
+            <tr><td>2</td><td>MUHAMMAD FIRDAUS RAEHAN</td><td>2021212025034</td></tr>
+            <tr><td>3</td><td>NOVRIYALDI</td><td>2021212025059</td></tr>
+            <tr><td>4</td><td>FAISAL MAULID RAHMAN</td><td>2021212025060</td></tr>
+            <tr><td>5</td><td>MUHAMAD FAJAR RAMADHAN</td><td>2021212025061</td></tr>
+            <tr><td>6</td><td>TALITHA AUDREY SALSABILA</td><td>2021212025062</td></tr>
+            <tr><td>7</td><td>MOCHAMAD RAMADANI</td><td>2021212025063</td></tr>
+            <tr><td>8</td><td>FAJAR KHAIRUDIN AKBAR</td><td>2021212025064</td></tr>
+            <tr><td>9</td><td>MUHAMAD HIKMAL AL FASYA</td><td>2021212025065</td></tr>
+            <tr><td>10</td><td>ABILLA SYAIFANI</td><td>2021212025066</td></tr>
+
+            <tr><td>11</td><td>SUCI SALSABILA</td><td>2021212025067</td></tr>
+            <tr><td>12</td><td>M. RAFLY NUR RAMADHAN AL FATHIR</td><td>2021212025068</td></tr>
+            <tr><td>13</td><td>HESTI JULIANTI</td><td>2021212025069</td></tr>
+            <tr><td>14</td><td>ADITYA NARAYAN</td><td>2021212025070</td></tr>
+            <tr><td>15</td><td>HARIS ALFARIZI</td><td>2021212025071</td></tr>
+            <tr><td>16</td><td>MAHARDHIKA RAMADHANI</td><td>2021212025072</td></tr>
+            <tr><td>17</td><td>MUHAMAD RIDHO YUSUP</td><td>2021212025073</td></tr>
+            <tr><td>18</td><td>SYIFA IZZATUNNISA</td><td>2021212025074</td></tr>
+            <tr><td>19</td><td>TANTO</td><td>2021212025075</td></tr>
+            <tr><td>20</td><td>HANDIKA PUTRA PERMANA</td><td>2021212025076</td></tr>
+
+            <tr><td>21</td><td>SITI NAZWA SALSABILA</td><td>2021212025077</td></tr>
+            <tr><td>22</td><td>NAILA PRATIWI</td><td>2021212025078</td></tr>
+            <tr><td>23</td><td>MUHAMAD REHAN ALI</td><td>2021212025079</td></tr>
+            <tr><td>24</td><td>ARIL SAPUTRA</td><td>2021212025080</td></tr>
+            <tr><td>25</td><td>SITI NAZWA AULIA</td><td>2021212025081</td></tr>
+            <tr><td>26</td><td>ZEIN PRAWIRA DIRJA</td><td>2021212025082</td></tr>
+            <tr><td>27</td><td>REVA AL-FINDA SWARI</td><td>2021212025083</td></tr>
+            <tr><td>28</td><td>AL ZAHRA KHAIRUN NISA</td><td>2021212025084</td></tr>
+            <tr><td>29</td><td>RIRIN</td><td>2021212025085</td></tr>
+            <tr><td>30</td><td>SINDI AULIA</td><td>2021212025086</td></tr>
+
+            <tr><td>31</td><td>NABILA PRATAMA PUTRI</td><td>2021212025087</td></tr>
+            <tr><td>32</td><td>DINA PUSPITASARI</td><td>2021212025088</td></tr>
+            <tr><td>33</td><td>BARHAN IBRAHIM</td><td>2021212025089</td></tr>
+            <tr><td>34</td><td>TIYAS SITI MUTIAH</td><td>2021212025090</td></tr>
+            <tr><td>35</td><td>MOCHAMAD IFDHA BUDI SATRIA</td><td>2021212025091</td></tr>
+            <tr><td>36</td><td>THUFEIL AZFA HUWAZA</td><td>2021212025092</td></tr>
+            <tr><td>37</td><td>ADINDA TRI MAULIDIANI</td><td>2021212025093</td></tr>
+            <tr><td>38</td><td>ZAHRAN FAUZAN</td><td>2021212025094</td></tr>
+            <tr><td>39</td><td>MIFTAHUDDIN</td><td>2021212025095</td></tr>
+            <tr><td>40</td><td>WISNU WASYA FATHI'ALAYA</td><td>2021212025096</td></tr>
+
+            <tr><td>41</td><td>AYU AULIA MAHARANI</td><td>2021212025097</td></tr>
+            <tr><td>42</td><td>SITI SYAHRIAH MAGFIROH</td><td>2021212025049</td></tr>
+            <tr><td>43</td><td>RIKE NUR FITRIANI</td><td>2021212025100</td></tr>
+            <tr><td>44</td><td>PAHMI</td><td>2021212025101</td></tr>
+            <tr><td>45</td><td>DEDEN SAIFULLAH</td><td>2021212025102</td></tr>
+            <tr><td>46</td><td>PUTRI DWI LESTARI</td><td>2021212025103</td></tr>
+
+        </table>
+
+    </div>
+
+    <div class="total-box">
+        Total Mahasiswa/i : 46
+    </div>
+
+</section>
+
+</body>
+</html>

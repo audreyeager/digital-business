@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Assignments</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* BODY */
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2f2f2f,
+        #5a5a5a,
+        #7a0013
+    );
+
+    min-height:100vh;
+}
+
+/* NAVBAR */
+
+nav{
+    background:rgba(122, 0, 19, 0.9);
+
+    backdrop-filter:blur(10px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 40px;
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+    margin-right:80px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#d9d9d9;
+}
+
+/* CONTAINER */
+
+.tugas-container{
+    padding-top:150px;
+    padding-bottom:80px;
+}
+
+/* HEADLINE */
+
+.headline{
+    text-align:center;
+
+    color:white;
+
+    font-size:65px;
+
+    margin-bottom:50px;
+
+    letter-spacing:3px;
+
+    text-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* TABLE */
+
+.table-container{
+    width:72%;
+
+    margin:auto;
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:30px;
+
+    max-height:650px;
+
+    overflow-y:scroll;
+
+    padding:45px;
+
+    box-shadow:0 8px 30px rgba(0,0,0,0.25);
+}
+
+/* SCROLL */
+
+.table-container::-webkit-scrollbar{
+    width:10px;
+}
+
+.table-container::-webkit-scrollbar-thumb{
+    background:#7a0013;
+    border-radius:10px;
+}
+
+/* BOX Assignments */
+
+.tugas-box{
+    background:white;
+
+    border-left:10px solid #7a0013;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    margin-bottom:35px;
+
+    transition:0.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* HOVER */
+
+.tugas-box:hover{
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* TANGGAL */
+
+.tanggal{
+    color:#7a0013;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+}
+
+/* TEXT */
+
+.tugas-box p{
+    color:#333;
+
+    line-height:1.9;
+
+    font-size:16px;
+}
+
+b{
+    color:#7a0013;
+}
+
+/* GRID MATKUL */
+
+.matkul-grid{
+    width:72%;
+
+    margin:50px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+}
+
+/* CARD */
+
+.matkul-card{
+    padding:30px;
+
+    border-radius:25px;
+
+    background:linear-gradient(
+        135deg,
+        #ffffff,
+        #d9d9d9
+    );
+
+    min-height:260px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+
+    transition:0.3s;
+}
+
+/* HOVER */
+
+.matkul-card:hover{
+    transform:translateY(-7px);
+}
+
+/* TITLE */
+
+.matkul-card h2{
+    font-size:24px;
+
+    line-height:1.5;
+
+    color:#7a0013;
+
+    margin-bottom:15px;
+}
+
+/* DOSEN */
+
+.matkul-card p{
+    font-size:16px;
+
+    color:#555;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+    min-height:60px;
+
+    display:flex;
+
+    align-items:flex-start;
+}
+
+/* BUTTON */
+
+.matkul-card a{
+    display:inline-block;
+
+    background:#7a0013;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px 22px;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+    text-align:center;
+}
+
+.matkul-card a:hover{
+    background:#a0001a;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    nav ul {
+        gap: 15px;
+        margin-right: 0;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .tugas-container {
+        padding-top: 180px;
+        padding-bottom: 40px;
+    }
+
+    .headline {
+        font-size: 40px;
+        letter-spacing: 2px;
+    }
+
+    .table-container {
+        width: 90%;
+        padding: 20px;
+        max-height: 500px;
+    }
+
+    .tugas-box {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .tanggal {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .tugas-box p {
+        font-size: 14px;
+    }
+
+    .matkul-grid {
+        width: 95%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin: 30px auto;
+    }
+
+    .matkul-card {
+        min-height: 200px;
+        padding: 20px;
+    }
+
+    .matkul-card h2 {
+        font-size: 18px;
+    }
+
+    .matkul-card p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 10px 15px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    .tugas-container {
+        padding-top: 150px;
+    }
+
+    .headline {
+        font-size: 28px;
+    }
+
+    .table-container {
+        width: 100%;
+        padding: 15px;
+        max-height: 400px;
+    }
+
+    .tugas-box {
+        padding: 15px;
+    }
+
+    .tanggal {
+        font-size: 18px;
+    }
+
+    .tugas-box p {
+        font-size: 12px;
+    }
+
+    .matkul-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .matkul-card {
+        min-height: auto;
+    }
+
+    .matkul-card h2 {
+        font-size: 16px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+Digital Business
+</div>
+
+<ul>
+<li><a href="index.html">HOME</a></li>
+<li><a href="Assignments.html">ASSIGNMENTS</a></li>
+<li><a href="tentang.html">ABOUT</a></li>
+<li><a href="kontak.html">CONTACT</a></li>
+</ul>
+
+</nav>
+
+<!-- CONTENT -->
+
+<div class="tugas-container">
+
+<h1 class="headline">
+TASK & DEADLINE UPDATE
+</h1>
+
+<!-- TABLE -->
+
+<div class="table-container">
+
+<!-- TUGAS 1 -->
+
+<div class="tugas-box">
+
+<div class="tanggal">
+Rabu, 27 Mei 2026
+</div>
+
+<p>
+
+<b>1. Matkul:</b> Ekonomi dan Bisnis Digital (GCR)<br>
+<b>Dosen:</b> Dindin Kurnia, S.Pd., M.Si<br>
+<b>Deadline:</b> 3 hari sebelum UTS<br><br>
+
+<b>Tugas:</b><br>
+
+Mahasiswa diminta membuat review/analisis mengenai regulasi ekonomi digital di Indonesia, seperti UU ITE, PP 71/2019, Peraturan OJK, perlindungan data pribadi, dan regulasi pajak ekonomi digital.
+
+</p>
+
+</div>
+
+<!-- TUGAS 2 -->
+
+<div class="tugas-box">
+
+<div class="tanggal">
+Jumat, 29 Mei 2026
+</div>
+
+<p>
+
+<b>1. Matkul:</b> Programming 1<br>
+<b>Dosen:</b> Opick<br>
+<b>Deadline:</b> Jumat, 29 Mei 2026 (23.59 WIB)<br><br>
+
+<b>Tugas:</b><br>
+
+Online kan website dan mengumpulkan link nya.
+
+</p>
+
+<p>
+
+<b>2. Matkul:</b> Sistem Informasi Bisnis<br>
+<b>Dosen:</b> Shofie Sulhan, E., A.Md. Kom., S.Pd.<br><br>
+
+<b>Tugas:</b><br>
+
+Membuat penjelasan aplikasi/software yang digunakan dalam bisnis beserta kegunaannya.
+
+</p>
+
+</div>
+
+<!-- TUGAS 3 -->
+
+<div class="tugas-box">
+
+<div class="tanggal">
+Sabtu, 30 Mei 2026
+</div>
+
+<p>
+
+<b>Dosen:</b> Shofie Sulhan, E., A.Md. Kom., S.Pd<br>
+<b>Matkul:</b> Sistem Informasi Bisnis<br><br>
+
+<b>Tugas:</b><br>
+
+Membuat tugas CIPP Evaluation bagian Context dan Input (CI) dengan kelompok maksimal 6 orang.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- GRID MATKUL -->
+
+<div class="matkul-grid">
+
+<!-- CARD 1 -->
+
+<div class="matkul-card">
+
+<h2>
+Literasi Digital dan Kemanusiaan
+</h2>
+
+<p>
+Rizki Riyanto, M.Pd
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="matkul-card">
+
+<h2>
+Kurikulum & Pembelajaran
+</h2>
+
+<p>
+Wahyu Bagja Sulfemi, M.Pd
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="matkul-card">
+
+<h2>
+Bahasa Inggris
+</h2>
+
+<p>
+Zainal Abidin Riam, S.Pd, MM.
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+<!-- CARD 4 -->
+
+<div class="matkul-card">
+
+<h2>
+Sistem Informasi Bisnis
+</h2>
+
+<p>
+Shofie Sulhan. E, A.Md. Kom., S.Pd.
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+<!-- CARD 5 -->
+
+<div class="matkul-card">
+
+<h2>
+Ekonomi Kreatif
+</h2>
+
+<p>
+Mohamad Muchlis, SE., M.Si.
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+<!-- CARD 6 -->
+
+<div class="matkul-card">
+
+<h2>
+Ekonomi dan Bisnis Digital
+</h2>
+
+<p>
+Dindin Kurnia, S.Pd., M.Si.
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+<!-- CARD 7 -->
+
+<div class="matkul-card">
+
+<h2>
+Teori Ekonomi Mikro
+</h2>
+
+<p>
+Ardhita, SE., S.Pd., MM
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+<!-- CARD 8 -->
+
+<div class="matkul-card">
+
+<h2>
+Computer Programming 1
+</h2>
+
+<p>
+Opick
+</p>
+
+<a href="#">
+LIHAT TUGAS
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

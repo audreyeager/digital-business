@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tentang</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#3a3a3a;
+}
+
+/* NAVBAR */
+
+nav{
+    background:#7a0013;
+    padding:22px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+}
+
+/* CONTENT */
+
+.container{
+    padding-top:110px;
+}
+
+/* BUTTON */
+
+.top-button{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    margin-bottom:50px;
+}
+
+.top-button a{
+    background:#8b0017;
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.top-button a:hover{
+    background:#a0001a;
+}
+
+/* CARD */
+
+.card-wrapper{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+
+    background:white !important;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    padding:30px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* FOTO */
+
+.card img{
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #7a0013;
+
+    margin-bottom:20px;
+}
+
+/* JUDUL */
+
+.card h2{
+    color:#7a0013;
+    margin-bottom:15px;
+}
+
+/* DESKRIPSI */
+
+.card p{
+    color:#333;
+    line-height:1.7;
+    font-size:15px;
+}
+
+/* BUTTON LIHAT */
+
+.card a{
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#7a0013;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:10px 28px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.card a:hover{
+    background:#a0001a;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .container {
+        padding-top: 180px;
+    }
+
+    .top-button {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    .top-button a {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .card-wrapper {
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .card h2 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 10px 15px;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    nav ul li a {
+        font-size: 11px;
+    }
+
+    .top-button {
+        margin-bottom: 20px;
+    }
+
+    .top-button a {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .card h2 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+
+    .card a {
+        padding: 8px 20px;
+        font-size: 12px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+    TENTANG
+</div>
+
+<ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="Assignments.html">ASSIGNMENTS</a></li>
+    <li><a href="tentang.html">ABOUT</a></li>
+    <li><a href="kontak.html">CONTACT</a></li>
+</ul>
+
+</nav>
+
+<!-- CONTENT -->
+
+<div class="container">
+
+<!-- BUTTON -->
+
+<div class="top-button">
+
+<a href="jadwal.html">
+    Jadwal Kuliah
+</a>
+
+<a href="#">
+    Modul Pembelajaran
+</a>
+
+<a href="nim.html">
+    NIM Mahasiswa/i
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card-wrapper">
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<img src="p2bak.jpg">
+
+<h2>P2BAK</h2>
+
+<p>
+Where new journeys began,
+strangers became friends,
+and memories were made.
+</p>
+
+<a href="#">
+LIHAT
+</a>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<img src="ypm.jpg">
+
+<h2>Youth Political Movement</h2>
+
+<p>
+A moment of courage,
+unity, and young voices
+fighting for change.
+</p>
+
+<a href="#">
+LIHAT
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
